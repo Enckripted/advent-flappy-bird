@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://com6dqq44vsbp"]
+
+[ext_resource type="Script" uid="uid://fvrpisdg77ij" path="res://scenes/entities/player.gd" id="1_08t41"]
+[ext_resource type="Texture2D" uid="uid://bssdpa8fwda0b" path="res://santa_sleigh.png" id="2_08t41"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ty0te"]
+size = Vector2(130, 60)
+
+[node name="Player" type="CharacterBody2D" unique_id=1568424178]
+motion_mode = 1
+script = ExtResource("1_08t41")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=809713321]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_08t41")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=788744618]
+position = Vector2(2, 1)
+shape = SubResource("RectangleShape2D_ty0te")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=158227004]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
